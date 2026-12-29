@@ -6,10 +6,7 @@
 const https = require("https");
 
 const NODES = [
-  { id: "sg-1", host: "sg-1.nazha.online", auth: "https://discord.gg/XeSCnk57ZF" },
-  { id: "sg-2", host: "sg-2.nazha.online", auth: "https://discord.gg/XeSCnk57ZF" },
-  { id: "sg-3", host: "sg-3.nazha.online", auth: "https://discord.gg/XeSCnk57ZF" },
-  { id: "main", host: "lavalink.nazha.online", auth: "nazhafreelava" },
+  { id: "main", host: "lavalink.nazha.bond", auth: "https://discord.gg/rHk2CTJpcM" },
 ];
 
 function check(node) {

@@ -2,14 +2,11 @@
 
 # --- lavalink-client (TS/JS) ---
 NODES = [
-  { "id": "nazha-sg1", "host": "sg-1.nazha.online",  "port": 443, "secure": true, "auth": "https://discord.gg/XeSCnk57ZF" },
-  { "id": "nazha-sg2", "host": "sg-2.nazha.online",  "port": 443, "secure": true, "auth": "https://discord.gg/XeSCnk57ZF" },
-  { "id": "nazha-sg3", "host": "sg-3.nazha.online",  "port": 443, "secure": true, "auth": "https://discord.gg/XeSCnk57ZF" },
-  { "id": "nazha-main", "host": "lavalink.nazha.online", "port": 443, "secure": true, "auth": "nazhafreelava" },
+  { "id": "nazha-main", "host": "lavalink.nazha.bond", "port": 443, "secure": true, "auth": "https://discord.gg/rHk2CTJpcM" },
 ]
 
 # --- Shoukaku ---
-# { name: "Nazha SG1", url: "sg-1.nazha.online:443", auth: "https://discord.gg/XeSCnk57ZF", secure: true }
+# { name: "Nazha", url: "lavalink.nazha.bond:443", auth: "https://discord.gg/rHk2CTJpcM", secure: true }
 
 # --- Wavelink (Python) ---
-# uri="wss://sg-1.nazha.online", password="https://discord.gg/XeSCnk57ZF", secure=True
+# uri="wss://lavalink.nazha.bond", password="https://discord.gg/rHk2CTJpcM", secure=True
