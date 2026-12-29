@@ -2,11 +2,11 @@
 
 # --- lavalink-client (TS/JS) ---
 NODES = [
-  { "id": "nazha-main", "host": "lavalink.nazha.bond", "port": 443, "secure": true, "auth": "https://discord.gg/rHk2CTJpcM" },
+  { "id": "nazha-main", "host": "lavalink.nazha.bond", "port": 443, "secure": true, "auth": "nazhamusic" },
 ]
 
 # --- Shoukaku ---
-# { name: "Nazha", url: "lavalink.nazha.bond:443", auth: "https://discord.gg/rHk2CTJpcM", secure: true }
+# { name: "Nazha", url: "lavalink.nazha.bond:443", auth: "nazhamusic", secure: true }
 
 # --- Wavelink (Python) ---
-# uri="wss://lavalink.nazha.bond", password="https://discord.gg/rHk2CTJpcM", secure=True
+# uri="wss://lavalink.nazha.bond", password="nazhamusic", secure=True
