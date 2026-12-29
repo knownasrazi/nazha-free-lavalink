@@ -11,7 +11,7 @@
 
 | Node | Host | Port | Secure | Password |
 |------|------|------|--------|----------|
-| **Nazha Free** | `lavalink.nazha.bond` | `443` | Yes (`true`) | `nazhamusic` |
+| **Nazha Free** | `lavalink.nazha.bond` | `443` | Yes (`true`) | `nazhamusic-freelava` |
 
 ### WebSocket / REST Endpoint
 
@@ -43,7 +43,7 @@ const lavalink = new LavalinkManager({
       host: "lavalink.nazha.bond",
       port: 443,
       secure: true,
-      authorization: "nazhamusic",
+      authorization: "nazhamusic-freelava",
     },
   ],
   sendToShard: (guildId, payload) => client.guilds.cache.get(guildId)?.shard?.send(payload),
@@ -58,7 +58,7 @@ import wavelink
 
 node = wavelink.Node(
     uri="https://lavalink.nazha.bond:443",
-    password="nazhamusic",
+    password="nazhamusic-freelava",
 )
 ```
 
@@ -70,7 +70,7 @@ const shoukaku = new Shoukaku(new Connectors.DiscordJS(client), [
   {
     name: "Nazha",
     url: "lavalink.nazha.bond:443",
-    auth: "nazhamusic",
+    auth: "nazhamusic-freelava",
     secure: true,
   },
 ]);
@@ -84,7 +84,7 @@ const manager = new Manager({
     {
       host: "lavalink.nazha.bond",
       port: 443,
-      password: "nazhamusic",
+      password: "nazhamusic-freelava",
       secure: true,
     },
   ],
@@ -99,7 +99,7 @@ const manager = new Manager({
 
 **Does `/v4/loadtracks` work?** Yes, full REST API is available on `https://lavalink.nazha.bond` with the same password.
 
-**Need support?** Join our Discord: `nazhamusic`
+**Need support?** Join our Discord: `nazhamusic-freelava`
 
 ---
 

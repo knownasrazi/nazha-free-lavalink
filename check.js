@@ -6,7 +6,7 @@
 const https = require("https");
 
 const NODES = [
-  { id: "main", host: "lavalink.nazha.bond", auth: "nazhamusic" },
+  { id: "main", host: "lavalink.nazha.bond", auth: "nazhamusic-freelava" },
 ];
 
 function check(node) {
